@@ -1,0 +1,21 @@
+* {
+    font-family: sans-serif;
+}
+
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background-color: darkolivegreen;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
